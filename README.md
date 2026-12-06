@@ -27,8 +27,8 @@ NEXORA is a multi-category e-commerce website developed as an ICT semester proje
 - Responsive design for different screen sizes.
 
 ## Project Team
-Allah Noor
-Ahmad Raza
+Allah Noor,
+Ahmad Raza,
 Abdul Wahab
 
 ## Project Structure
